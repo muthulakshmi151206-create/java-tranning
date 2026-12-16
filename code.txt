@@ -1,0 +1,93 @@
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        if (n % 3 == 0) {
+            System.out.println("hi");
+        }
+        if (n % 5 == 0) {
+            System.out.println("hello");
+        }
+    }
+}
+odd or even with out %
+
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        if ((n/2)*2 == n)
+            System.out.println("even");
+        
+        else 
+            System.out.println("odd");
+        
+    }
+}another method
+
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        if ((n&1)== 0)
+        {
+            System.out.println("even");
+        }
+        
+        else 
+        {
+            System.out.println("odd");
+        }
+        
+    }
+}
+
+
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int q=(a/b);
+        
+
+        if (a%b==0)
+        {
+            System.out.println("divisible");
+        }
+         System.out.println("quasiont:"+q);
+            if(q%2==0)
+            
+        {   
+           
+            System.out.println("Even Quotient");
+        }
+                
+        
+         if(q%2!=0)
+            
+        {
+            System.out.println("Odd Quotient");
+        } 
+        
+                
+        
+        else
+         {
+               System.out.println("non divisible");
+         }
+        
+    }
+}
+

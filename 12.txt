@@ -1,0 +1,59 @@
+The Dividing Competition
+
+Problem Statement:
+
+During a mathematics competition, teacher Mrs. Lakshmi gives two students, Karthik and Naveen, a pair of numbers. She asks them to find out whether the first number can be divided evenly by the second number.
+
+However, she introduces an additional challenge. If the first number is divisible by the second number, they must also determine whether the quotient is even or odd.
+
+Karthik decides to write a Java program that performs both operations automatically.
+
+Given two integers, help Karthik display whether the division is possible without a remainder and classify the resulting quotient.
+
+Sample Input 1:
+
+20 5
+
+Sample Output 1:
+
+Divisible
+
+Quotient: 4
+
+Even Quotient
+
+Sample Input 2:
+
+21 3
+
+Sample Output 2:
+
+Divisible
+
+Quotient: 7
+
+Odd Quotient
+
+Sample Input 3:
+
+22 5
+
+Sample Output 3:
+
+Not Divisible
+
+Constraints:
+
+1 ≤ A, B ≤ 100000
+
+The second number must not be zero.
+
+Use modulus and conditional statements.
+
+Shared with
+kuick.io
+·
+Share something in seconds
+Report
+Footer
+
